@@ -97,7 +97,7 @@ comments:
     issue_term: # < url | pathname | title | ...>
   # Giscus options › https://giscus.app
   giscus:
-    repo: "initial-as/blog" # <gh-username>/<repo>
+    repo: "initial-as/blog-jekyll" # <gh-username>/<repo>
     repo_id: "R_kgDOLpEZXQ"
     category: Announcements
     category_id: "DIC_kwDOLpEZXc4CeeRD"
