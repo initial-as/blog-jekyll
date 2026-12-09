@@ -4,7 +4,7 @@
 [![Build and Deploy Status](https://github.com/initial-as/blog/actions/workflows/pages-deploy.yml/badge.svg)][CI/CD]
 [![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
 
-[initial-as.github.io/blog-jekyll][blog]
+[initial-as.github.io/blog-jekyll](https://initial-as.github.io/blog-jekyll)
 
 [blog]: https://initial-as.github.io/blog
 [gem]: https://rubygems.org/gems/jekyll-theme-chirpy
